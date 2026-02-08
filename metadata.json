@@ -1,0 +1,9 @@
+
+{
+  "name": "Freelancer Monjil | Monvect IT - Ultra-Premium Creative Director",
+  "description": "The official portfolio of Freelancer Monjil, founder of Monvect IT. Specializing in world-class Graphic Design, Digital Marketing, and Cinematic Brand Identity for international clients.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
